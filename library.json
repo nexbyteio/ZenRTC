@@ -1,0 +1,11 @@
+{
+  "name": "ZenRTC",
+  "version": "1.0.0",
+  "description": "Robust DS3231 RTC helper for ESP32 with OSF handling, time sanity checks, and NVS last-good epoch.",
+  "keywords": ["rtc", "ds3231", "esp32", "time"],
+  "authors": [{"name": "NexByteIO", "maintainer": true}],
+  "frameworks": ["arduino"],
+  "platforms": ["espressif32"],
+  "headers": ["ZenRTC.h"],
+  "license": "MIT"
+}
